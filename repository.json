@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "yochen.animesource",
+  "name": "AnimeSource Extensions",
+  "description": "Manually installable source extensions for Anime List.",
+  "$schema": "./spec/repository.schema.json",
+  "packages": [
+    {
+      "sourceId": "ani.gamer.com.tw",
+      "name": "巴哈姆特動畫瘋",
+      "version": 5,
+      "versionName": "1.2.1",
+      "hostApiVersion": 6,
+      "adult": false,
+      "downloadUrl": "dist/ani.gamer.com.tw-5.animesource",
+      "sha256": "2e0cbb49288613419e31b4fc5fe62b3a31cfe13282e0db8a9061c403cd1b812b",
+      "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
+    },
+    {
+      "sourceId": "anime1.one",
+      "name": "Anime1.one",
+      "version": 4,
+      "versionName": "1.1.1",
+      "hostApiVersion": 6,
+      "adult": false,
+      "downloadUrl": "dist/anime1.one-4.animesource",
+      "sha256": "f29ee3f8c9e1c10d8aa699f79c1ed75b0891404e31051e2bbb220c313f309c6e",
+      "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
+    },
+    {
+      "sourceId": "hanime1.me.preview",
+      "name": "Hanime1.me",
+      "version": 14,
+      "versionName": "0.1.4",
+      "hostApiVersion": 6,
+      "adult": true,
+      "downloadUrl": "dist/hanime1.me.preview-14.animesource",
+      "sha256": "78a47287fa54246452b82089ae2f0af92fcea2a8af1fb210a46cecaa8f04ed9a",
+      "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
+    }
+  ]
+}
