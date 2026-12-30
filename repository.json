@@ -17,6 +17,17 @@
       "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
     },
     {
+      "sourceId": "anime1.me",
+      "name": "Anime1.me",
+      "version": 5,
+      "versionName": "1.2.1",
+      "hostApiVersion": 6,
+      "adult": false,
+      "downloadUrl": "dist/anime1.me-5.animesource",
+      "sha256": "1126b2944900be2c78aba1c8ec70b1cb039a68c9fa88fdf0403c2a8470f036f2",
+      "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
+    },
+    {
       "sourceId": "anime1.one",
       "name": "Anime1.one",
       "version": 4,
@@ -25,6 +36,17 @@
       "adult": false,
       "downloadUrl": "dist/anime1.one-4.animesource",
       "sha256": "f29ee3f8c9e1c10d8aa699f79c1ed75b0891404e31051e2bbb220c313f309c6e",
+      "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
+    },
+    {
+      "sourceId": "anime1.pw",
+      "name": "Anime1.pw",
+      "version": 4,
+      "versionName": "1.1.1",
+      "hostApiVersion": 6,
+      "adult": true,
+      "downloadUrl": "dist/anime1.pw-4.animesource",
+      "sha256": "ebc566b44d488542789fbbb5df24923c0107aaad6cda29a0c3f597b0d3c0acec",
       "signerKeyId": "f86de5e418c6e5051140ad448582c4303b05a56a3caca4c1fbf19b5ca5b28b3e"
     },
     {
